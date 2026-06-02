@@ -60,7 +60,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-gray-800 mt-10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-sm text-gray-500">
-          <p>© {new Date().getFullYear()} ShopZoro. All rights reserved.</p>
+          <p>© 2024 ShopZoro. All rights reserved.</p>
           <div className="flex gap-4">
             <a href="/" className="hover:text-gray-300 transition-colors">Privacy Policy</a>
             <a href="/" className="hover:text-gray-300 transition-colors">Terms of Service</a>
